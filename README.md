@@ -22,7 +22,7 @@
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 - 🔭 I’m currently working on **[Signature Verification System](https://github.com/moinmulla2007-helloworld/Signature--verification-system)**
 
@@ -34,7 +34,7 @@
 
 - 💬 Ask me about **React, Vue, GSAP, Python and AI-powered applications**
 
-- 👨‍💻 All of my projects are available at **[github.com/moinmulla2007-helloworld](https://github.com/moinmulla2007-helloworld)**
+- 👨‍💻 All of my projects are available at **[My GitHub Profile](https://github.com/moinmulla2007-helloworld)**
 
 - 📫 How to reach me: **moinmulla2007@gmail.com**
 
@@ -42,7 +42,7 @@
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
 <p align="center">
 
@@ -67,24 +67,42 @@
 ### 💻 Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" />
+  <img
+    src="https://skillicons.dev/icons?i=python,cpp,js,html,css"
+    alt="Python C++ JavaScript HTML CSS"
+  />
 </p>
 
 ### 🤖 AI / Machine Learning / Data
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+<img
+  src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv"
+  alt="TensorFlow PyTorch OpenCV"
+/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img
+  src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"
+  alt="LangChain"
+/>
 
-<img src="https://img.shields.io/badge/RAG-LLM%20Applications-blueviolet?style=for-the-badge" />
+<img
+  src="https://img.shields.io/badge/RAG-LLM%20Applications-blueviolet?style=for-the-badge"
+  alt="RAG"
+/>
 
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img
+  src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"
+  alt="scikit-learn"
+/>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img
+  src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"
+  alt="Pandas"
+/>
 
 </p>
 
@@ -92,20 +110,32 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,fastapi" />
+<img
+  src="https://skillicons.dev/icons?i=react,nodejs,fastapi"
+  alt="React Node.js FastAPI"
+/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
+<img
+  src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"
+  alt="Vue.js"
+/>
 
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
+<img
+  src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white"
+  alt="GSAP"
+/>
 
 </p>
 
 ### 🗄️ Databases & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode" />
+  <img
+    src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode"
+    alt="MySQL Docker Git GitHub VS Code"
+  />
 </p>
 
 ---
@@ -114,44 +144,39 @@
 
 <p align="center">
 
-<img
-  src="https://github-readme-stats.vercel.app/api?username=moinmulla2007-helloworld&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
-  height="180"
-  alt="GitHub Stats"
-/>
+<a href="https://github.com/moinmulla2007-helloworld">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=moinmulla2007-helloworld&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false"
+    height="180"
+    alt="Moin's GitHub Stats"
+  />
+</a>
 
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=moinmulla2007-helloworld&layout=compact&theme=transparent&hide_border=true&langs_count=8"
-  height="180"
-  alt="Top Languages"
-/>
-
-</p>
-
----
-
-# 🔥 Contribution Streak
-
-<p align="center">
-
-<img
-  src="https://streak-stats.demolab.com?user=moinmulla2007-helloworld&theme=transparent&hide_border=true"
-  alt="GitHub Contribution Streak"
-/>
+<a href="https://github.com/moinmulla2007-helloworld">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=moinmulla2007-helloworld&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    height="180"
+    alt="Moin's Top Languages"
+  />
+</a>
 
 </p>
 
 ---
 
-# 📈 Contribution Activity Graph
+# 📈 Contribution Activity
 
 <p align="center">
 
+<a href="https://github.com/moinmulla2007-helloworld">
+
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=moinmulla2007-helloworld&theme=github-compact&hide_border=true"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=moinmulla2007-helloworld&theme=github-dark&hide_border=true&area=true"
   width="100%"
-  alt="GitHub Contribution Graph"
+  alt="Moin's GitHub Contribution Graph"
 />
+
+</a>
 
 </p>
 
@@ -162,28 +187,23 @@
 <p align="center">
 
 <img
-  src="https://img.shields.io/github/followers/moinmulla2007-helloworld?label=Followers&style=for-the-badge&logo=github"
+  src="https://img.shields.io/github/followers/moinmulla2007-helloworld?label=Followers&style=for-the-badge&logo=github&color=2f81f7"
   alt="GitHub Followers"
 />
 
 <img
-  src="https://img.shields.io/github/stars/moinmulla2007-helloworld?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&logo=github"
+  src="https://img.shields.io/github/stars/moinmulla2007-helloworld?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&logo=github&color=2f81f7"
   alt="GitHub Stars"
 />
 
-</p>
-
-<p align="center">
+<a href="https://github.com/moinmulla2007-helloworld?tab=repositories">
 
 <img
-  src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmoinmulla2007-helloworld&query=%24.public_repos&label=Public%20Repositories&color=2F81F7&style=for-the-badge&logo=github"
-  alt="Public Repositories"
+  src="https://img.shields.io/badge/View%20My-Repositories-181717?style=for-the-badge&logo=github&logoColor=white"
+  alt="View Repositories"
 />
 
-<img
-  src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmoinmulla2007-helloworld&query=%24.following&label=Following&color=2F81F7&style=for-the-badge&logo=github"
-  alt="Following"
-/>
+</a>
 
 </p>
 
@@ -197,23 +217,29 @@
 
 <td width="50%" valign="top">
 
-### 🔐 Signature Verification System
+<h3>🔐 Signature Verification System</h3>
 
-An AI-powered system focused on analyzing and verifying signatures.
+<p>
+An AI-powered project focused on analyzing and verifying signatures.
+</p>
 
-🔗 **Repository:**  
-[View Project](https://github.com/moinmulla2007-helloworld/Signature--verification-system)
+<a href="https://github.com/moinmulla2007-helloworld/Signature--verification-system">
+  🔗 View Repository
+</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🎥 Video Analyzer & Transcripter
+<h3>🎥 Video Analyzer & Transcripter</h3>
 
+<p>
 A project designed to analyze video content and generate useful transcripts and insights.
+</p>
 
-🔗 **Repository:**  
-[View Project](https://github.com/moinmulla2007-helloworld/Video-analyzer-and-transcripter)
+<a href="https://github.com/moinmulla2007-helloworld/Video-analyzer-and-transcripter">
+  🔗 View Repository
+</a>
 
 </td>
 
@@ -230,7 +256,7 @@ A project designed to analyze video content and generate useful transcripts and 
 <a href="https://github.com/moinmulla2007-helloworld/Signature--verification-system">
 
 <img
-  src="https://github-readme-stats.vercel.app/api/pin/?username=moinmulla2007-helloworld&repo=Signature--verification-system&theme=transparent&hide_border=true"
+  src="https://github-readme-stats.vercel.app/api/pin/?username=moinmulla2007-helloworld&repo=Signature--verification-system&theme=github_dark&hide_border=true"
   alt="Signature Verification System"
 />
 
@@ -239,7 +265,7 @@ A project designed to analyze video content and generate useful transcripts and 
 <a href="https://github.com/moinmulla2007-helloworld/Video-analyzer-and-transcripter">
 
 <img
-  src="https://github-readme-stats.vercel.app/api/pin/?username=moinmulla2007-helloworld&repo=Video-analyzer-and-transcripter&theme=transparent&hide_border=true"
+  src="https://github-readme-stats.vercel.app/api/pin/?username=moinmulla2007-helloworld&repo=Video-analyzer-and-transcripter&theme=github_dark&hide_border=true"
   alt="Video Analyzer and Transcripter"
 />
 
